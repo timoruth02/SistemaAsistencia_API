@@ -1,0 +1,6 @@
+@SistemaAsistenciaAPI_HostAddress = http://localhost:5062
+
+GET {{SistemaAsistenciaAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
